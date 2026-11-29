@@ -20,7 +20,7 @@ import subprocess
 import sys
 import unittest
 
-from uefi_tests_base import UEFITestsBase
+from uefi_tests_base import UEFITestsBase, UEFINotAvailable
 
 
 class SanityTests(UEFITestsBase):
